@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment variables (keep secrets out of Git!)
+.env
+.env.local
+.env.*.local
+
+# Keep example env templates tracked
+!.env.example
+
+# Build outputs
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
