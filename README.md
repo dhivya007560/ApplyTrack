@@ -4,6 +4,8 @@
 
 Instead of relying on scattered spreadsheets or notes, ApplyTrack lets users record every role they apply to, monitor progress across hiring stages (`Applied`, `Shortlisted`, `Interview`, `Rejected`), track upcoming interview dates and preparation notes, search by company or job title, and view real-time summary statistics.
 
+**Live Application:** [https://apply-track-hazel.vercel.app](https://apply-track-hazel.vercel.app)
+
 ---
 
 ## Table of Contents
@@ -97,6 +99,7 @@ ApplyTrack/
 ├── .gitignore
 ├── README.md
 ├── package-lock.json
+├── screenshots/
 ├── client/
 │   ├── .env.example
 │   ├── index.html
@@ -144,19 +147,19 @@ ApplyTrack/
 
 ## Application Screenshots
 
-> Placeholders below are reserved for application screenshots once captured and added to the repository.
+> Screenshots are stored in the [`screenshots/`](screenshots/) folder. Add the corresponding `.png` files below to display them in this README.
 
 ### 1. Dashboard Overview
-`[Screenshot Placeholder: Dashboard displaying Total Applications, Applied, Shortlisted, Interviews, and Rejected statistics cards]`
+![Dashboard Overview](screenshots/dashboard.png)
 
 ### 2. Application List
-`[Screenshot Placeholder: Responsive card grid showing job applications with company name, job title, dates, optional metadata, and Edit/Delete actions]`
+![Application List](screenshots/application-list.png)
 
 ### 3. Add / Edit Application Form
-`[Screenshot Placeholder: Modal form for adding or editing a job application with required and optional fields]`
+![Add and Edit Application Form](screenshots/add-edit-form.png)
 
 ### 4. Status Tracking & Filtering
-`[Screenshot Placeholder: Search bar and status filter pills highlighting active status filtering and color-coded status badges]`
+![Status Tracking and Filtering](screenshots/status-tracking.png)
 
 ---
 
