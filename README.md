@@ -21,9 +21,10 @@ Instead of relying on scattered spreadsheets or notes, ApplyTrack lets users rec
 9. [Validation and Error Handling](#validation-and-error-handling)
 10. [AI-Assisted Development Experience – Code0](#ai-assisted-development-experience--code0)
 11. [Testing](#testing)
-12. [Future Improvements](#future-improvements)
-13. [Author](#author)
-14. [License](#license)
+12. [Manual Testing](#manual-testing)
+13. [Future Improvements](#future-improvements)
+14. [Author](#author)
+15. [License](#license)
 
 ---
 
@@ -370,6 +371,32 @@ As part of the Frigga Cloud assessment, **Code0** was used strictly as a code-re
 - **Recommended Future Testing Tools:**
   - **Frontend:** [Vitest](https://vitest.dev/) + [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/) for component rendering, form validation, and filter interactions.
   - **Backend:** [Node.js built-in test runner](https://nodejs.org/api/test.html) or [Jest](https://jestjs.io/) paired with [Supertest](https://github.com/ladjs/supertest) for testing REST endpoints, validation middleware, and error responses.
+
+---
+
+## Manual Testing
+
+| Test Scenario | Expected Result | Status |
+|---|---|---|
+| Create application | New application is saved and displayed | Passed |
+| Edit application | Existing application details are updated | Passed |
+| Delete application | Application is deleted after confirmation | Passed |
+| Search by company name | Matching applications are displayed | Passed |
+| Search by job title | Matching applications are displayed | Passed |
+| Filter by application status | Applications with the selected status are displayed | Passed |
+| Submit empty required fields | Validation prevents invalid submission | Passed |
+| Invalid application status | Invalid status is rejected | Passed |
+
+### Testing Approach
+- Manually tested the main CRUD workflows.
+- Checked form validation for required fields.
+- Verified search and status filtering.
+- Checked that application changes are reflected in the dashboard.
+
+### Known Limitations
+- Automated test cases are not currently configured.
+- Authentication and user-specific application management are not implemented.
+- Pagination can be added for larger application lists.
 
 ---
 
