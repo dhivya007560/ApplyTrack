@@ -22,9 +22,10 @@ Instead of relying on scattered spreadsheets or notes, ApplyTrack lets users rec
 10. [AI-Assisted Development Experience – Code0](#ai-assisted-development-experience--code0)
 11. [Testing](#testing)
 12. [Manual Testing](#manual-testing)
-13. [Future Improvements](#future-improvements)
-14. [Author](#author)
-15. [License](#license)
+13. [Deployment](#deployment)
+14. [Future Improvements](#future-improvements)
+15. [Author](#author)
+16. [License](#license)
 
 ---
 
@@ -147,8 +148,6 @@ ApplyTrack/
 ---
 
 ## Application Screenshots
-
-> Screenshots are stored in the [`screenshots/`](screenshots/) folder. Add the corresponding `.png` files below to display them in this README.
 
 ### 1. Dashboard Overview
 ![Dashboard Overview](screenshots/dashboard.png)
@@ -400,13 +399,22 @@ As part of the Frigga Cloud assessment, **Code0** was used strictly as a code-re
 
 ---
 
+## Deployment
+
+ApplyTrack is deployed as a full-stack web application where the Vercel-hosted React frontend communicates with the deployed Express backend on Render over HTTPS:
+
+- **Frontend (Vercel):** [https://apply-track-hazel.vercel.app](https://apply-track-hazel.vercel.app)
+- **Backend (Render):** [https://applytrack-backend-cxut.onrender.com](https://applytrack-backend-cxut.onrender.com)
+- **Backend Health Check:** [Check Backend Health](https://applytrack-backend-cxut.onrender.com/api/health)
+
+---
+
 ## Future Improvements
 
 The following enhancements are not yet implemented and are planned as future improvements:
 - **User Authentication & Authorization:** JWT-based signup/login so multiple students can maintain private, isolated application dashboards.
 - **Pagination & Sorting Controls:** Server-side pagination (`page`, `limit`) and customizable sorting (by interview date, company name, or status).
 - **Automated Testing & CI:** Unit and integration tests with Vitest, React Testing Library, and Supertest.
-- **Cloud Deployment:** Hosting the React frontend (e.g., Vercel or Netlify) and Express backend (e.g., Render or Railway) with production environment configuration.
 
 ---
 
