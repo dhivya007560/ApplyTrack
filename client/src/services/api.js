@@ -1,11 +1,12 @@
 import axios from 'axios';
 
-const API_BASE_URL =
-  import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
+const API_BASE_URL = (
+  import.meta.env.VITE_API_URL || 'http://localhost:5000/api'
+).replace(/\/+$/, '');
 
 const apiClient = axios.create({
   baseURL: API_BASE_URL,
-  timeout: 10000,
+  timeout: 30000,
   headers: {
     'Content-Type': 'application/json',
   },
@@ -19,10 +20,10 @@ export const getApiErrorMessage = (error) => {
     return error.response.data.message;
   }
   if (error.code === 'ECONNABORTED') {
-    return 'Request timed out. Please check if the backend server is running.';
+    return 'Request timed out. The backend server may be waking up—please try again.';
   }
   if (error.request) {
-    return 'Cannot connect to the server. Make sure the backend is running on http://localhost:5000.';
+    return `Cannot connect to the server (${API_BASE_URL}). Please verify the backend is online and CORS allows this site.`;
   }
   return error.message || 'An unexpected error occurred.';
 };
